@@ -1,0 +1,66 @@
+/* Write your code here. */
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0px;
+}
+.container {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/social-buttons-bg.png');
+  background-size: cover;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.heading {
+  font-family: 'Bree Serif';
+  color: white;
+  font-size: 30px;
+}
+.button1 {
+  background-color: #eab308;
+  width: 100px;
+  padding: 10px;
+  color: white;
+  border-style: none;
+  border-radius: 10px;
+  font-family: 'Roboto';
+}
+.button2 {
+  background-color: #ffffff;
+  width: 150px;
+  padding: 10px;
+  color: black;
+  border-style: none;
+  border-radius: 10px;
+  margin: 20px;
+  font-family: 'Roboto';
+}
+.button3 {
+  background-color: #1d4ed8;
+  width: 100px;
+  padding: 10px;
+  color: white;
+  border-style: none;
+  border-radius: 10px;
+  font-family: 'Roboto';
+}
+.butn {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+@media screen and (min-width: 768px) {
+  .butn {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+  }
+  .heading {
+    font-size: 60px;
+  }
+}
